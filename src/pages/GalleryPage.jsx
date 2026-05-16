@@ -5,67 +5,31 @@ import DNavbar from '../components/dfitness/DNavbar';
 import DFloatingAppButton from '../components/dfitness/DFloatingAppButton';
 import DFooter from '../components/dfitness/DFooter';
 
+
 const photos = [
-  {
-    src: 'https://media.base44.com/images/public/69f5d827c5ce0133f44af216/854d7120a_Snimkaobrazovky2026-05-14o214333.png',
-    alt: 'D-Fitness posilňovňa – stroje a lavičky',
-    caption: 'Profesionálne stroje Hammer Strength',
-  },
-  {
-    src: 'https://media.base44.com/images/public/69f5d827c5ce0133f44af216/b2a7cc249_Snimkaobrazovky2026-05-14o214343.png',
-    alt: 'D-Fitness recepcia',
-    caption: 'Recepcia D-Fitness',
-  },
-  {
-    src: 'https://media.base44.com/images/public/69f5d827c5ce0133f44af216/ba712fc82_Snimkaobrazovky2026-05-14o214403.png',
-    alt: 'D-Fitness činky a stroje',
-    caption: 'Kompletná sada profesionálnych činiek',
-  },
-  {
-    src: 'https://media.base44.com/images/public/69f5d827c5ce0133f44af216/2126efb08_Snimkaobrazovky2026-05-14o214507.png',
-    alt: 'Hammer Strength Seated Bicep stroj',
-    caption: 'Hammer Strength – Seated Bicep',
-  },
-  {
-    src: 'https://media.base44.com/images/public/69f5d827c5ce0133f44af216/c9249d1ff_fokta.jpg',
-    alt: 'D-Fitness kardio zóna',
-    caption: 'Kardio zóna – Life Fitness bežecké pásy',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&q=80',
-    alt: 'Posilňovňa vybavenie',
-    caption: 'Moderné tréningové vybavenie',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=1200&q=80',
-    alt: 'Činky',
-    caption: 'Voľné váhy a činky',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1200&q=80',
-    alt: 'Tréning',
-    caption: 'Funkčná tréningová zóna',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=1200&q=80',
-    alt: 'Stroje v posilňovni',
-    caption: 'Technogym – profesionálne stroje',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=1200&q=80',
-    alt: 'Bench press',
-    caption: 'Zóna bench pressu',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80',
-    alt: 'Posilňovňa interiér',
-    caption: 'Priestranný interiér posilňovne',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1593079831268-3381b0db4a77?w=1200&q=80',
-    alt: 'Kettlebelly a funkčné náradie',
-    caption: 'Funkčná zóna – kettlebells a náradie',
-  },
+  { src: "/fitkorecepce.jpg", alt: 'Recepcia fitness', span: 'col-span-2 row-span-2' },
+
+  { src: "/stroj16.jpg", alt: 'Fitness zóna', span: '' },
+  { src: "/stroj15.jpg", alt: 'Posilňovňa interiér', span: '' },
+
+
+  { src: "/stroj14.jpg", alt: 'Hammer Strength stroj', span: '' },
+  { src: "/stroj13.jpg", alt: 'Silové stroje', span: '' },
+  { src: "/stroj12.jpg", alt: 'Leg press', span: '' },
+
+  { src: "/stroj9.jpg", alt: 'Hammer Strength vybavenie', span: '' },
+  { src: "/stroj8.jpg", alt: 'Fitness recepcia', span: '' },
+  { src: "/stroj7.jpg", alt: 'Multifunkčný stroj', span: '' },
+
+  { src: "/stroj6.jpg", alt: 'Tréningová zóna', span: '' },
+  { src: "/storj5.jpg", alt: 'Silové vybavenie', span: '' },
+  { src: "/stroj4.jpg", alt: 'Činky a lavičky', span: '' },
+
+  { src: "/storj3.jpg", alt: 'Leg press stroje', span: '' },
+  { src: "/stroj2.jpg", alt: 'Moderné fitness stroje', span: '' },
+  { src: "/stroj1.jpg", alt: 'Kladkový systém', span: '' },
+
+
 ];
 
 export default function GalleryPage() {

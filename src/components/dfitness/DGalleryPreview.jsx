@@ -4,14 +4,16 @@ import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const previewPhotos = [
-  { src: 'https://media.base44.com/images/public/69f5d827c5ce0133f44af216/854d7120a_Snimkaobrazovky2026-05-14o214333.png', alt: 'Stroje Hammer Strength', span: 'col-span-2 row-span-2' },
-  { src: 'https://media.base44.com/images/public/69f5d827c5ce0133f44af216/b2a7cc249_Snimkaobrazovky2026-05-14o214343.png', alt: 'Recepcia D-Fitness', span: '' },
-  { src: 'https://media.base44.com/images/public/69f5d827c5ce0133f44af216/ba712fc82_Snimkaobrazovky2026-05-14o214403.png', alt: 'Činky a stroje', span: '' },
-  { src: 'https://media.base44.com/images/public/69f5d827c5ce0133f44af216/2126efb08_Snimkaobrazovky2026-05-14o214507.png', alt: 'Hammer Strength Seated Bicep', span: '' },
-  { src: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80', alt: 'Moderné vybavenie', span: '' },
-  { src: 'https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&q=80', alt: 'Voľné váhy', span: '' },
-  { src: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80', alt: 'Funkčná zóna', span: '' },
-  { src: 'https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=800&q=80', alt: 'Technogym stroje', span: '' },
+    {src: "/fitkorecepce.jpg", alt: 'Recepcia fitness', span: 'col-span-2 row-span-2' },
+  { src: "/stroj16.jpg", alt: 'Fitness zóna', span: '' },
+  { src: "/stroj15.jpg", alt: 'Posilňovňa interiér', span: '' },
+
+  { src: "/stroj14.jpg", alt: 'Hammer Strength stroj', span: '' },
+  { src: "/stroj13.jpg", alt: 'Silové stroje', span: '' },
+  { src: "/stroj12.jpg", alt: 'Leg press', span: '' },
+
+
+
 ];
 
 export default function DGalleryPreview() {
